@@ -1,0 +1,17 @@
+[general]
+import = ["colors.toml"]
+live_config_reload = true
+
+[window]
+decorations = "None"
+
+[font]
+size = 14.0
+normal = { family = "FiraCode Nerd Font Mono" }
+bold = { family = "FiraCode Nerd Font Mono" }
+italic = { family = "FiraCode Nerd Font Mono" }
+bold_italic = { family = "FiraCode Nerd Font Mono" }
+
+[cursor]
+style = {shape = "Beam", blinking = "on"}
+
