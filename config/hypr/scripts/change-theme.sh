@@ -10,7 +10,8 @@ case "$chosen" in
         cp $HOME/Documents/dotfiles/config/hypr/themes/catppuccin-hyprpaper.conf $HOME/Documents/dotfiles/config/hypr/hyprpaper.conf;
         cp $HOME/Documents/dotfiles/config/mako/themes/catppuccin-blue $HOME/Documents/dotfiles/config/mako/config;
         cp $HOME/Documents/dotfiles/config/waybar/theme/catppuccin-blue.css $HOME/Documents/dotfiles/config/waybar/theme/colors.css;
-        cp $HOME/Documents/dotfiles/config/kitty/themes/Catppuccin-Mocha.conf $HOME/Documents/dotfiles/config/kitty/theme.conf;
+        cp $HOME/Documents/dotfiles/config/alacritty/themes/catppuccin.toml $HOME/Documents/dotfiles/config/alacritty/colors.toml;
+        #cp $HOME/Documents/dotfiles/config/kitty/themes/Catppuccin-Mocha.conf $HOME/Documents/dotfiles/config/kitty/theme.conf;
         hyprctl reload;
         makoctl reload;
         killall waybar; waybar &
@@ -25,7 +26,8 @@ case "$chosen" in
         cp $HOME/Documents/dotfiles/config/hypr/themes/catppuccin-hyprpaper.conf $HOME/Documents/dotfiles/config/hypr/hyprpaper.conf;
         cp $HOME/Documents/dotfiles/config/mako/themes/catppuccin-red $HOME/Documents/dotfiles/config/mako/config;
         cp $HOME/Documents/dotfiles/config/waybar/theme/catppuccin-red.css $HOME/Documents/dotfiles/config/waybar/theme/colors.css;
-        cp $HOME/Documents/dotfiles/config/kitty/themes/Catppuccin-Mocha.conf $HOME/Documents/dotfiles/config/kitty/theme.conf;
+        cp $HOME/Documents/dotfiles/config/alacritty/themes/catppuccin.toml $HOME/Documents/dotfiles/config/alacritty/colors.toml;
+        #cp $HOME/Documents/dotfiles/config/kitty/themes/Catppuccin-Mocha.conf $HOME/Documents/dotfiles/config/kitty/theme.conf;
         hyprctl reload;
         makoctl reload;
         killall waybar; waybar &
@@ -40,7 +42,8 @@ case "$chosen" in
         cp $HOME/Documents/dotfiles/config/hypr/themes/everforest-hyprpaper.conf $HOME/Documents/dotfiles/config/hypr/hyprpaper.conf;
         cp $HOME/Documents/dotfiles/config/mako/themes/everforest $HOME/Documents/dotfiles/config/mako/config;
         cp $HOME/Documents/dotfiles/config/waybar/theme/everforest.css $HOME/Documents/dotfiles/config/waybar/theme/colors.css;
-        cp $HOME/Documents/dotfiles/config/kitty/themes/Everforest-Dark-Hard.conf $HOME/Documents/dotfiles/config/kitty/theme.conf;
+        #cp $HOME/Documents/dotfiles/config/kitty/themes/Everforest-Dark-Hard.conf $HOME/Documents/dotfiles/config/kitty/theme.conf;
+        cp $HOME/Documents/dotfiles/config/alacritty/themes/everforest-hard.toml $HOME/Documents/dotfiles/config/alacritty/colors.toml;
         hyprctl reload;
         makoctl reload;
         killall waybar; waybar &        
@@ -55,7 +58,8 @@ case "$chosen" in
         cp $HOME/Documents/dotfiles/config/hypr/themes/gruvbox-dark-hyprpaper.conf $HOME/Documents/dotfiles/config/hypr/hyprpaper.conf;
         cp $HOME/Documents/dotfiles/config/mako/themes/gruvbox-dark $HOME/Documents/dotfiles/config/mako/config;
         cp $HOME/Documents/dotfiles/config/waybar/theme/gruvbox.css $HOME/Documents/dotfiles/config/waybar/theme/colors.css;
-        cp $HOME/Documents/dotfiles/config/kitty/themes/Gruvbox-Dark-Hard.conf $HOME/Documents/dotfiles/config/kitty/theme.conf;
+        #cp $HOME/Documents/dotfiles/config/kitty/themes/Gruvbox-Dark-Hard.conf $HOME/Documents/dotfiles/config/kitty/theme.conf;
+        cp $HOME/Documents/dotfiles/config/alacritty/themes/gruvbox-dark.toml $HOME/Documents/dotfiles/config/alacritty/colors.toml;
         hyprctl reload;
         makoctl reload;
         killall waybar; waybar &
@@ -70,7 +74,8 @@ case "$chosen" in
         cp $HOME/Documents/dotfiles/config/hypr/themes/nord-dark-hyprpaper.conf $HOME/Documents/dotfiles/config/hypr/hyprpaper.conf;
         cp $HOME/Documents/dotfiles/config/mako/themes/nord-dark $HOME/Documents/dotfiles/config/mako/config;
         cp $HOME/Documents/dotfiles/config/waybar/theme/nord.css $HOME/Documents/dotfiles/config/waybar/theme/colors.css;
-        cp $HOME/Documents/dotfiles/config/kitty/themes/Nord-Dark.conf $HOME/Documents/dotfiles/config/kitty/theme.conf;
+        #cp $HOME/Documents/dotfiles/config/kitty/themes/Nord-Dark.conf $HOME/Documents/dotfiles/config/kitty/theme.conf;
+        cp $HOME/Documents/dotfiles/config/alacritty/themes/nord.toml $HOME/Documents/dotfiles/config/alacritty/colors.toml;
         hyprctl reload;
         makoctl reload;
         killall waybar; waybar &
